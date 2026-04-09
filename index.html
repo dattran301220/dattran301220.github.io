@@ -1,10 +1,113 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>Portfolio của Đạt</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đạt Trần | AI Researcher Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: -50px auto 50px;
+            padding: 0 20px;
+        }
+        .card {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+        h1 { color: var(--primary); margin-bottom: 10px; }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-item {
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 0 10px 10px 0;
+            padding: 15px;
+        }
+        .badge {
+            background: var(--primary);
+            color: #000;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        footer { text-align: center; color: #64748b; font-size: 0.9rem; }
+    </style>
 </head>
 <body>
-    <h1>Chào mừng đến với trang web của Đạt!</h1>
-    <p>Đây là nơi mình chia sẻ các dự án AI và Machine Learning.</p>
+
+<header>
+    <h1>TRẦN QUỐC ĐẠT</h1>
+    <p>AI & Machine Learning Developer | Python Enthusiast</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3><i class="fas fa-user-graduate"></i> Giới thiệu</h3>
+        <p>Chào bạn! Mình là sinh viên đam mê nghiên cứu về Trí tuệ nhân tạo. Thế mạnh của mình là Python, phân tích dữ liệu và xây dựng các mô hình Machine Learning ứng dụng trong quản lý hành chính công.</p>
+    </div>
+
+    <div class="card">
+        <h3><i class="fas fa-code-branch"></i> Dự án nghiên cứu</h3>
+        <div class="project-grid">
+            <div class="project-item">
+                <span class="badge">Regression</span>
+                <h4>Dự báo áp lực hồ sơ UBND</h4>
+                <p>Sử dụng Linear Regression để dự báo lượng hồ sơ. Đạt chỉ số <b>MSE: 0.045</b>.</p>
+            </div>
+            <div class="project-item">
+                <span class="badge">Deep Learning</span>
+                <h4>Nhận diện chữ số MNIST</h4>
+                <p>Xây dựng mạng CNN đạt độ chính xác <b>99.2%</b> trên tập thử nghiệm.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3><i class="fas fa-tools"></i> Kỹ năng</h3>
+        <p>
+            <span class="badge">Python</span> <span class="badge">Scikit-learn</span> 
+            <span class="badge">GitHub</span> <span class="badge">SQL</span> 
+            <span class="badge">Pandas</span> <span class="badge">Computer Vision</span>
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 dattran301220.github.io. Built with passion & AI.</p>
+    </footer>
+</div>
+
 </body>
 </html>
